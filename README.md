@@ -22,16 +22,16 @@ wget EpiCrossGen/model/stage2_esm_small_model_.pt
 
 ### 3. Prepare Your Data
 
-Create a CSV file with your HLA alleles and their sequences (`stratified_train.csv`):
-```csv
-HLA_allele,HLA_seq
-HLA-A*02:01,GSHSMRYFFTSVSRPGRGEPRFIAVGYVDDTQFVRFDSDAASPREEPRAPWIEQEGPEYWDGETRKVKAHSQTDRANLGTLRGYYNQSEAGSHTVQRMYGCDLGPDGRLLRGHDQSAYDGKDYIALNEDLRSWTAADTAAAQITQRKWEAARVAEQLRAYAQTQWKQQFFVKQ
-HLA-B*07:02,GSHSMRYFFTSVSRPGRGEPRFIAVGYVDDTQFVRFDSDAASPREEPRAPWIEQEGPEYWDGETRKVKALQDTDRANLGTLRGYYNQSEAGSHTVQRMYGCDLGPDGRLLRGHDQSAYDGKDYIALNEDLRSWTAADTAAAQITQRKWEAARVAEQLRQLRAYLEEYLRQQ
-HLA-DRB1*04:01,AQYGFMVHVVLSVGSVLSCMEQTPQSMPSVWVWMGLCVAGPPGTVAEVTGGVVVVVVVVVVVVVVVVVVVVPSGTWGF
+Create a CSV file with your HLA alleles and their sequences (`final_design_set.csv`):
+``csv
+Parent_Epitope
+SIINFEKL
+AAQLTLAVP
+KYQAVTTTC
 ```
 
 ### 4. Run the Notebook
-Open `epitope_design.ipynb` and follow the cells:
+Open `epitope_design.ipynb` (EpiCrossGen/epitope_design/epitope_design.ipynb) and follow the cells:
 - Load model weights
 - Load your data
 - Generate optimized epitope sequences
