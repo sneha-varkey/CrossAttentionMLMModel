@@ -67,8 +67,8 @@ SIINFEKL,HLA-B*07:02,5.98,SIIQFEKL,6.51,0.53
 ## How It Works
 
 1. **Scan** — The model automatically scans your peptides across 100+ HLA alleles (see HLA list in `EpiCrossGen/model/HLA_SEQ`):
-   - **Class I** (8–11 aa): HLA-A, B
-   - **Class II** (11–25 aa): HLA-DR, DP, DQ
+   - **Class I**: HLA-A, B
+   - **Class II**: HLA-DR, DP, DQ
    
    For each peptide, it selects the top 3 HLA alleles and designs optimized sequences.
 
